@@ -41,3 +41,8 @@ Record a short [Loom video](https://www.loom.com) showing how it works, includin
 ### 4. Deadline
 
 Please complete and submit the result within 1 ~ 2 hours unless otherwise discussed.
+
+
+# Explanation
+
+[Loom Recording](https://www.loom.com/share/0bf7e67e771542288dd93b58bc3e8022?sid=7054bb2a-4681-4610-99af-36b7471de447)
